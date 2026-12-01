@@ -1,0 +1,7 @@
+1. Extraia o ZIP.
+2. Envie index.html, .nojekyll e a pasta imagens para a raiz de um repositório público GitHub.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abra a URL pública indicada pelo GitHub.
+5. Clique em Copiar artigo com imagens. No Telegraph, substitua o corpo existente se desejar. Copie o título separadamente.
+6. Verifique as imagens antes de publicar. Se o editor bloquear imagens coladas, use Copiar URLs das 9 imagens e insira cada URL pública individualmente.
+O conteúdo não foi alterado. O botão precisa de navegador com suporte à Clipboard API e HTTPS.
